@@ -1,23 +1,23 @@
-#EXTINF:0 group-title="2026-11-30 00:33",00-Midnight@D-1
+#EXTINF:0 group-title="2026-11-30 17:46",00-Midnight@D-1
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",00-Midnight-IPTV@D-1
+#EXTINF:0 group-title="2026-11-30 17:46",00-Midnight-IPTV@D-1
 https://raw.githubusercontent.com/boxkim14/m3u8/refs/heads/main/Movie.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",00-Mnight-IPTV@D-1
-https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8#EXTINF:0 group-title="2026-11-30 00:33",01-Model Giniko@D-1
-https://rpn1.bozztv.com/inim03/live1/modelinc/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA1OjMzOjI1IEFNJmhhc2hfdmFsdWU9UTdwb1IxUTFZZ09FNmxCbEd1WWFmUT09JnZhbGlkbWludXRlcz0xNDQw
-#EXTINF:0 group-title="2026-11-30 00:33",02-Model Chic@D-1
+#EXTINF:0 group-title="2026-11-30 17:46",00-Mnight-IPTV@D-1
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8#EXTINF:0 group-title="2026-11-30 17:46",01-Model Giniko@D-1
+https://rpn1.bozztv.com/inim03/live1/modelinc/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiAxMDo0NjozMiBQTSZoYXNoX3ZhbHVlPTFSdUpzU0ZBeVozSkYwdmJJOVFIQVE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MA==
+#EXTINF:0 group-title="2026-11-30 17:46",02-Model Chic@D-1
 https://fl1004.bozztv.com/ushba72/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",03-Model Couture@D-1
-https://fl1004.bozztv.com/ushba75/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",04-Biki Bottom@D-1
-https://fl1004.bozztv.com/ushba-m5/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",05-Model Pulse@D-1
-https://fl1004.bozztv.com/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="2026-11-30 00:33",05-Model Miami@D-1
-https://rpn3.tulixcdn.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA1OjI4OjMwIEFNJmhhc2hfdmFsdWU9eEdwT043YXRrMkd4K3FoWEZHeUdLQT09JnZhbGlkbWludXRlcz0xNDQ1JnN0cm1fbGVuPTI4
-#EXTINF:0 group-title="2026-11-30 00:33",05-Miami TV@D-1
-https://tgn.tulixcdn.com/trn03/gin-miamitv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA1OjI4OjMxIEFNJmhhc2hfdmFsdWU9VllTNVh2STd3eEN5bVVNNDVaem81dz09JnZhbGlkbWludXRlcz0xNDQ1JnN0cm1fbGVuPTE3
-#EXTINF:0 group-title="2026-11-30 00:33",06-K-Dance Midnight@D-1
+#EXTINF:0 group-title="2026-11-30 17:46",03-Model Couture@D-1
+https://fl1004.tulixcdn.com/ushba75/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="2026-11-30 17:46",04-Biki Bottom@D-1
+https://fl1004.tulixcdn.com/ushba-m5/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="2026-11-30 17:46",05-Model Pulse@D-1
+https://fl1004.tulixcdn.com/ushba-mafia/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="2026-11-30 17:46",05-Model Miami@D-1
+https://rpn3.tulixcdn.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiAxMDo0MTozNSBQTSZoYXNoX3ZhbHVlPXJBNFVrclpmV3UwUkpmeG5EcVpOYmc9PSZ2YWxpZG1pbnV0ZXM9MTQ0NSZzdHJtX2xlbj0yOA==
+#EXTINF:0 group-title="2026-11-30 17:46",05-Miami TV@D-1
+https://tgn.tulixcdn.com/trn03/gin-miamitv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiAxMDo0MTozNiBQTSZoYXNoX3ZhbHVlPThRRjgxR1NlNllBTEJ2U0U5bDlDbkE9PSZ2YWxpZG1pbnV0ZXM9MTQ0NSZzdHJtX2xlbj0xNw==
+#EXTINF:0 group-title="2026-11-30 17:46",06-K-Dance Midnight@D-1
 https://glb.tulixcdn.com/glb/ushba43/index.m3u8?token=1c71924f9d3ccdf6dfa6d78c4acb99e2
-#EXTINF:0 group-title="2026-11-30 00:33",07-Vibe Midnight@D-1
-https://glb.bozztv.com/glb/ushba61/index.m3u8
+#EXTINF:0 group-title="2026-11-30 17:46",07-Vibe Midnight@D-1
+https://glb.tulixcdn.com/glb/ushba61/index.m3u8
